@@ -1,0 +1,10 @@
+﻿.vs/
+.vscode/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+/src/StarleInternet.Api/cliente.json
+
+/src/StarleInternet.Api/appsettings.Development.json

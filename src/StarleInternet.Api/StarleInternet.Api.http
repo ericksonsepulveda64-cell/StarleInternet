@@ -1,0 +1,6 @@
+@StarleInternet.Api_HostAddress = http://localhost:5166
+
+GET {{StarleInternet.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StarleInternet - Iniciar sesión</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #101827, #173b60);
+            padding: 20px;
+        }
+
+        .login-container {
+            width: 100%;
+            max-width: 410px;
+            background: white;
+            padding: 40px 35px;
+            border-radius: 18px;
+            box-shadow: 0 15px 45px rgba(0,0,0,0.3);
+        }
+
+        .logo {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .logo-icon {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .logo h1 {
+            color: #173b60;
+            font-size: 29px;
+        }
+
+        .logo p {
+            color: #777;
+            font-size: 11px;
+            letter-spacing: 2px;
+            margin-top: 7px;
+        }
+
+        h2 {
+            color: #172b42;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #26384d;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #d5dce5;
+            border-radius: 8px;
+            font-size: 15px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #1684d8;
+            box-shadow: 0 0 0 3px rgba(22,132,216,0.12);
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: #1684d8;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 8px;
+        }
+
+        button:hover {
+            background: #106bb3;
+        }
+
+        #mensaje {
+            margin-top: 15px;
+            text-align: center;
+            font-size: 13px;
+            color: #b45309;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #999;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="logo">
+            <div class="logo-icon">📡</div>
+            <h1>StarleInternet</h1>
+            <p>SISTEMA DE GESTIÓN DE INTERNET</p>
+        </div>
+
+        <h2>Iniciar sesión</h2>
+        <p class="subtitle">Bienvenido. Introduce tus datos para continuar.</p>
+
+        <form id="loginForm">
+
+            <div class="form-group">
+                <label for="administrador">Administrador</label>
+                <input
+                    type="text"
+                    id="administrador"
+                    placeholder="Nombre del administrador"
+                    autocomplete="username"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="contrasena">Contraseña</label>
+                <input
+                    type="password"
+                    id="contrasena"
+                    placeholder="Introduce tu contraseña"
+                    autocomplete="current-password"
+                    required>
+            </div>
+
+            <button type="submit">INICIAR SESIÓN</button>
+
+            <div id="mensaje"></div>
+
+        </form>
+
+        <div class="footer">
+            StarleInternet © 2026
+            <br><br>
+            Acceso exclusivo para usuarios autorizados
+        </div>
+
+    </div>
+
+    <script>
+        document.getElementById("loginForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            document.getElementById("mensaje").textContent =
+                "Pantalla creada. Estamos preparando la conexión segura.";
+        });
+    </script>
+
+</body>
+</html>
