@@ -71,3 +71,26 @@ input:focus, select:focus { outline: 2px solid #9bd5ff; border-color: var(--azul
   .acciones { flex-direction: column-reverse; }
   .acciones .boton { text-align: center; }
 }
+
+
+/* Interactividad - Fase 2 */
+.mensaje-error { display: none; color: #b42318; font-size: .82rem; }
+.mensaje-error.visible { display: block; }
+input.campo-invalido { border-color: #b42318; background: #fff8f7; }
+.resultado-formulario { margin: 22px 0 0; padding: 0; font-weight: 700; }
+.resultado-formulario.exito, .resultado-formulario.error-general { padding: 12px 14px; border-radius: 8px; }
+.resultado-formulario.exito { color: #176b3a; background: #e9f7ef; }
+.resultado-formulario.error-general { color: #9f231b; background: #fff0ee; }
+.seccion-filtro { max-width: 1100px; }
+.seccion-filtro > input { margin-top: 7px; }
+.aviso-filtro { color: var(--gris); font-size: .9rem; margin: 10px 0; }
+.lista-clientes { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; }
+.cliente-item { display: grid; grid-template-columns: 1fr 1fr auto; align-items: center; gap: 14px; background: var(--blanco); border: 1px solid var(--borde); border-radius: 10px; padding: 14px 18px; }
+.cliente-item[hidden] { display: none; }
+.estado-cliente { font-size: .8rem; font-weight: 700; border-radius: 20px; padding: 4px 10px; }
+.activo-cliente { color: #176b3a; background: #e9f7ef; }
+.pendiente-cliente { color: #875b00; background: #fff5d6; }
+.suspendido-cliente { color: #9f231b; background: #fff0ee; }
+@media (max-width: 600px) {
+  .cliente-item { grid-template-columns: 1fr; gap: 4px; }
+}
