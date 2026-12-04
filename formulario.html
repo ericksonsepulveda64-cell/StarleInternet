@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>StarleInternet | Registro de clientes</title>
   <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header class="encabezado">
@@ -26,23 +27,27 @@
       <p>Completa los datos principales para mantener organizada la información del servicio.</p>
     </div>
 
-    <form class="formulario" action="#" method="post">
+    <form class="formulario" id="formularioCliente" novalidate>
       <div class="grupo-campos">
         <div class="campo">
-          <label for="nombre">Nombre</label>
-          <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan" required>
+          <label for="nombre">Nombre <span aria-hidden="true">*</span></label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan" required aria-describedby="errorNombre">
+          <small class="mensaje-error" id="errorNombre"></small>
         </div>
         <div class="campo">
-          <label for="apellido">Apellido</label>
-          <input type="text" id="apellido" name="apellido" placeholder="Ej. Pérez" required>
+          <label for="apellido">Apellido <span aria-hidden="true">*</span></label>
+          <input type="text" id="apellido" name="apellido" placeholder="Ej. Pérez" required aria-describedby="errorApellido">
+          <small class="mensaje-error" id="errorApellido"></small>
         </div>
         <div class="campo">
-          <label for="telefono">Teléfono</label>
-          <input type="tel" id="telefono" name="telefono" placeholder="809-000-0000">
+          <label for="telefono">Teléfono <span aria-hidden="true">*</span></label>
+          <input type="tel" id="telefono" name="telefono" placeholder="809-000-0000" required aria-describedby="errorTelefono">
+          <small class="mensaje-error" id="errorTelefono"></small>
         </div>
         <div class="campo">
-          <label for="correo">Correo electrónico</label>
-          <input type="email" id="correo" name="correo" placeholder="cliente@correo.com">
+          <label for="correo">Correo electrónico <span aria-hidden="true">*</span></label>
+          <input type="email" id="correo" name="correo" placeholder="cliente@correo.com" required aria-describedby="errorCorreo">
+          <small class="mensaje-error" id="errorCorreo"></small>
         </div>
         <div class="campo campo-completo">
           <label for="direccion">Dirección</label>
@@ -62,11 +67,12 @@
           <input type="date" id="fecha" name="fecha">
         </div>
       </div>
+      <p id="resultadoFormulario" class="resultado-formulario" role="status" aria-live="polite"></p>
       <div class="acciones">
         <a class="boton boton-secundario" href="index.html">Volver al inicio</a>
-        <button class="boton" type="submit">Guardar cliente</button>
+        <button class="boton" type="submit">Validar datos</button>
       </div>
-      <p class="nota">Maquetación académica: el formulario todavía no almacena información.</p>
+      <p class="nota">Esta fase demuestra validación en el navegador; todavía no almacena información en una base de datos.</p>
     </form>
   </main>
 
